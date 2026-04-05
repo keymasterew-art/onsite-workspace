@@ -1,0 +1,4 @@
+# .gitignore for workspace directory
+workspace/
+venv
+.ruff_cache
