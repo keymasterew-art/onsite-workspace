@@ -2,3 +2,4 @@
 workspace/
 venv
 .ruff_cache
+docs

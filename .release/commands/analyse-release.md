@@ -18,6 +18,24 @@ description: Release-Änderungen analysieren (7 Tage, Statistik, Sicherheit, Än
 
 5. **Zusammenfassung erstellen**: Lies `docs/release-analysis.md`. **Nur wenn die Analyse andere Inhalte enthält** (Statistik, Sicherheit, Änderungstypen oder Detail-Listen): Einen Abschnitt **„Zusammenfassung“** direkt unter der Überschrift einfügen – vor dem Zeitraum und den Detail-Listen –, die Änderungen in eigenen Worten zusammenfassen (Was wurde wo geändert? Welche Themen? Welche Muster?) und die aktualisierte Datei speichern. **Wenn die Analyse keine anderen Inhalte hat, keinen Zusammenfassungs-Abschnitt erzeugen.**
 
+6. **Projektzusammenfassungen**: Für jedes Projekt in `docs/release-analysis.md` soll eine detaillierte Zusammenfassung der Änderungen erstellt werden, die nicht nur die Commits mit Hash auflistet, sondern auch erklärende Beschreibungen der Änderungen enthält. Diese Zusammenfassung sollte:
+   - Die wichtigsten Änderungen pro Projekt darstellen
+   - Den Zweck und die Auswirkungen der Änderungen erklären
+   - Eine strukturierte Darstellung mit Titel "Zusammenfassung" und "Änderungen" bieten
+   - Die Änderungen nach Themen kategorisieren (z.B. Sicherheit, Netzwerk, Backups, Konfiguration)
+   - Für jedes Projekt eine Übersicht über die Commit-Hashes und deren Beschreibungen enthalten
+
+7. **Struktur der Projektdetails**: Die Projektinformationen sollen folgendermaßen strukturiert sein:
+   ```
+   ### Projektname
+   
+   **Zusammenfassung:** [Kurze Beschreibung der Hauptänderungen und deren Zweck]
+   
+   **Änderungen:**
+   - Commit-Hash (Beschreibung der Änderung)
+   - Commit-Hash (Beschreibung der Änderung)
+   ```
+
 ### Skript-Verhalten (Referenz)
 
 - Input: `docs/release-todo.md` mit `## <kapitel>` und `- [ ] <projekt>`; nur offene Checkboxen werden analysiert.
