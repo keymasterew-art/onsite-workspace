@@ -183,7 +183,17 @@ def main():
     for project in projects:
         project_name = project["name"]
         project_url = project["http_url_to_repo"]
-        project_path = os.path.join("workspace", project["path_with_namespace"])
+
+        # Remove the 'cta-computing/on-site-ict/operations-infrastructure' prefix from the path
+        path_with_namespace = project["path_with_namespace"]
+        if path_with_namespace.startswith(
+            "cta-computing/on-site-ict/operations-infrastructure/"
+        ):
+            path_with_namespace = path_with_namespace.replace(
+                "cta-computing/on-site-ict/operations-infrastructure/", ""
+            )
+
+        project_path = os.path.join("workspace", path_with_namespace)
 
         # Create directory structure
         os.makedirs(os.path.dirname(project_path), exist_ok=True)
