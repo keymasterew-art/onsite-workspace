@@ -155,6 +155,7 @@ def clone_project(project_url, project_path):
         # Update existing repository
         print(f"Updating {project_path}")
         subprocess.run(["git", "fetch", "--all"], cwd=project_path, check=True)
+        subprocess.run(["git", "pull", "--all"], cwd=project_path, check=True)
     else:
         # Clone new repository
         print(f"Cloning {project_url} to {project_path}")
