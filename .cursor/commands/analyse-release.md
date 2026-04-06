@@ -1,0 +1,1 @@
+../../.release/commands/analyse-release.md
